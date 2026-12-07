@@ -1,0 +1,24 @@
+{
+  "appId": "com.this2that.app",
+  "appName": "This2That",
+  "webDir": "../dist",
+  "backgroundColor": "#000000",
+  "loggingBehavior": "debug",
+  "android": {
+    "backgroundColor": "#000000",
+    "allowMixedContent": false,
+    "minWebViewVersion": 94
+  },
+  "ios": {
+    "backgroundColor": "#000000",
+    "contentInset": "always",
+    "scheme": "This2That"
+  },
+  "server": {
+    "androidScheme": "https",
+    "errorPath": "webview-update.html",
+    "allowNavigation": [
+      "this2that.vercel.app"
+    ]
+  }
+}

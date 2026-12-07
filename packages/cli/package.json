@@ -1,0 +1,35 @@
+{
+  "name": "@this2that/app",
+  "version": "0.0.0-development",
+  "description": "Run This2That locally and offline: private, in-browser tools for PDF, images, video, audio and developers.",
+  "keywords": ["this2that", "pdf", "image-converter", "video-converter", "offline", "privacy", "pwa", "wasm", "cli"],
+  "homepage": "https://github.com/this2that/this2that#packages",
+  "bugs": "https://github.com/this2that/this2that/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/this2that/this2that.git",
+    "directory": "packages/cli"
+  },
+  "license": "MIT",
+  "author": "This2That",
+  "type": "module",
+  "bin": {
+    "this2that": "bin/openfile.mjs"
+  },
+  "files": [
+    "bin/",
+    "dist/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "prepare-dist": "node scripts/prepare-dist.mjs",
+    "start": "node bin/openfile.mjs"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
